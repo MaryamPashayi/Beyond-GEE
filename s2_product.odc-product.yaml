@@ -1,0 +1,11 @@
+# s2_product.odc-product.yaml (shortened example)
+name: sentinel_2_c1_l2a
+description: Sentinel-2 Level-2A from Earth Search
+metadata_type: eo3
+metadata:
+  product:
+    name: sentinel_2_c1_l2a
+measurements:
+  - {name: red, dtype: uint16, nodata: 0, units: "1"}
+  - {name: nir, dtype: uint16, nodata: 0, units: "1"}
+  - {name: scl, dtype: uint8,  nodata: 0, units: "1"}
